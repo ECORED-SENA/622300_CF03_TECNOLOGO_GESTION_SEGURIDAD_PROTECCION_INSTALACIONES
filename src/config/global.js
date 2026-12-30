@@ -305,10 +305,6 @@ export default {
       link: 'https://www.avigilon.com/es/blog/types-of-cctv-cameras',
     },
     {
-      referencia: 'Avigilon Corporation. (s.f.). Types of CCTV cameras.',
-      link: 'https://www.avigilon.com/es/blog/types-of-cctv-cameras',
-    },
-    {
       referencia:
         'Axis Communications. (2022). Network video products: Technical specifications and installation guidelines.',
       link: '',
@@ -385,11 +381,6 @@ export default {
     },
     {
       referencia:
-        'Lateris. (2024, 9 de octubre). La tecnología en la seguridad privada: Innovaciones y tendencias.',
-      link: 'https://lateris.com/seguridad-privada1/tecnologia-seguridad-privada-innovaciones-tendencias/',
-    },
-    {
-      referencia:
         'Ministerio de Vivienda, Ciudad y Territorio. (2001). Ley 675 de 2001: Por medio de la cual se expide el régimen de propiedad horizontal.',
       link: 'https://minvivienda.gov.co/sites/default/files/normativa/0675%20-%202001.pdf',
     },
@@ -402,16 +393,6 @@ export default {
       referencia:
         'National Institute of Standards and Technology. (2020). NIST Special Publication 800-94 - Guide to intrusion detection and prevention systems.',
       link: '',
-    },
-    {
-      referencia:
-        'Nova Seguridad. (s.f.). Inteligencia artificial en la seguridad privada.',
-      link: 'https://www.novaseguridad.com.co/inteligencia-artificial-seguridad-privada/',
-    },
-    {
-      referencia:
-        'Nova Seguridad. (s.f.). La tecnología de la seguridad privada en la nueva era.',
-      link: 'https://www.novaseguridad.com.co/seguridad-privada-tecnologia/',
     },
     {
       referencia:
@@ -458,11 +439,6 @@ export default {
         'Tumal Enríquez, A. C. (2023, 18 de octubre). Importancia de la actualización en normatividad de Seguridad y Salud en el Trabajo en Colombia. Boletín Informativo CEI. Universidad Mariana.',
       link: 'https://revistas.umariana.edu.co/index.php/BoletinInformativoCEI/article/view/3656/3867',
     },
-    {
-      referencia:
-        'Video Surveillance Guide. (2024). Technical specifications database for security cameras.',
-      link: 'https://www.videosurveillance-guide.com',
-    },
   ],
   creditos: [
     {
@@ -471,12 +447,12 @@ export default {
         {
           nombre: 'Claudia Johanna Gómez Pérez',
           cargo:
-            'Profesional 06 - Responsable ecosistema virtual de recursos educativos digitales',
+            'Profesional 06. Responsable Ecosistema Virtual de Recursos Educativos Digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Olga Constanza Bermúdez',
-          cargo: 'Responsable de Línea de Producción Huila',
+          nombre: 'Olga Constanza Bermúdez Jaimes',
+          cargo: 'Responsable de línea de producción Huila',
           centro: 'Dirección General',
         },
       ],
@@ -487,7 +463,7 @@ export default {
       autores: [
         {
           nombre: 'Paola Andrea Tello Zambrano',
-          cargo: 'Experto temático',
+          cargo: 'Experta temática',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
@@ -504,14 +480,14 @@ export default {
       titulo: 'DISEÑO Y DESARROLLO DE RECURSOS EDUCATIVOS DIGITALES',
       autores: [
         {
-          nombre: 'Juan José Calderon Gutiérrez',
+          nombre: 'Fredy Fabian Ortiz Segura',
           cargo: 'Diseñador de contenidos digitales',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
           nombre: 'Cielo Damaris Angulo Rodríguez',
-          cargo: 'Desarrollador <i>fullstack</i>',
+          cargo: 'Desarrollador <i>full stack</i>',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
@@ -523,18 +499,24 @@ export default {
         },
         {
           nombre: 'Cristhian Giovanni Gordillo Segura',
-          cargo: 'Intérprete lenguaje de señas',
+          cargo: 'Intérprete Lenguaje de señas',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
           nombre: 'Juan Pablo Rojas Polania',
-          cargo: 'Animador y productor multimedia',
+          cargo: 'Animador y productor audiovisual',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: 'María Carolina Tamayo López',
+          nombre: 'Carlos Eduardo Garavito Parada',
+          cargo: 'Animador y productor audiovisual',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'Maria Carolina Tamayo Lopez',
           cargo: 'Locución',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',

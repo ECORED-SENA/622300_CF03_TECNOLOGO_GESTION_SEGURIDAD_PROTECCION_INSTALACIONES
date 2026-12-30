@@ -6,7 +6,7 @@
       .row.justify-content-center
         .col-lg-10.mb-5.bgs.p-4.brad
           figure
-            img(src="@/assets/curso/sintesis.svg", alt="")
+            img(src="@/assets/curso/sintesis.svg", alt="El esquema presenta la estructura temática del componente Tecnología y plan de seguridad, organizado en tres ejes: tecnología aplicada a la seguridad privada, sistemas de videovigilancia y plan de seguridad. En conjunto, presenta los temas que orientan la protección de activos, la gestión de riesgos, el uso de herramientas tecnológicas y la planificación integral de la seguridad organizacional.")
         .col-auto
           a.anexo.mb-5(:href="obtenerLink('/downloads/Sintesis.pdf')" target="_blank")
             .anexo__icono

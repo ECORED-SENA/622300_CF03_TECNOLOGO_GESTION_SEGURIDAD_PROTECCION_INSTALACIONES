@@ -470,7 +470,7 @@
       Separador
       #t_3_7.titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 3.7 Evaluación y mejora continua
-      p.mb-5 La evaluación y mejora continua permiten verificar la efectividad del plan de seguridad y promover acciones orientadas al fortalecimiento permanente de los procesos de protección. para lograrlo, se aplican acciones orientadas al seguimiento, análisis y actualización permanente del plan de seguridad, entre las cuales se encuentran:
+      p.mb-5 La evaluación y mejora continua permiten verificar la efectividad del plan de seguridad y promover acciones orientadas al fortalecimiento permanente de los procesos de protección. Para lograrlo, se aplican acciones orientadas al seguimiento, análisis y actualización permanente del plan de seguridad, entre las cuales se encuentran:
       .bg-carrusel
         .px-5
           .row.align-items-center.mb-0
